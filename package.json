@@ -1,0 +1,25 @@
+{
+  "name": "cli-template",
+  "version": "0.0.1",
+  "description": "Please add a description for your project",
+  "license": "BSD-3-Clause",
+  "author": "Your Name",
+  "type": "module",
+  "bin": {
+    "cli": "dist/cli.js"
+  },
+  "scripts": {
+    "test": "node --loader ts-node/esm --test",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^24.9.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

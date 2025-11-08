@@ -1,0 +1,17 @@
+string: 'string'
+number: 42
+boolean: true
+null_value: null
+list:
+  - list_item1
+  - list_item2
+object:
+  key1: value1
+  key2: value2
+nested_object:
+  key1:
+    sub_key1: sub_value1
+    sub_key2: sub_value2
+  key2:
+    - list_item1
+    - list_item2
